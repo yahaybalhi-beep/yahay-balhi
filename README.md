@@ -1,0 +1,5 @@
+# يحي بلحي — نسور قرطاج
+
+Static fan site. Deploy the contents of this folder to Vercel as a static project (no build command, output directory `.`). Or upload to a GitHub repository and import it into Vercel. Open index.html locally to preview; an internet connection is required for portraits.
+
+Roster: FIFA 2026 squad list, Tunisia page 44: https://fdp.fifa.org/assetspublic/ce281/pdf/SquadLists-English.pdf . Names and positions are editable in app.js. Photos are requested at runtime from Wikipedia's public REST API; they are not bundled. Some players may have no available photo, API access may be blocked, or a title may need correction. The site shows a numbered placeholder in those cases. Source links appear in the player dialog. Verify image identity and licensing before publishing; Wikipedia images have individual attribution/license requirements. For reliable production images, replace the runtime lookup with locally hosted, properly licensed portraits and appropriate attribution. No affiliation with FIFA or the Tunisian federation.
